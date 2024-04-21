@@ -17,3 +17,6 @@ Feeling like you're drowning in a stormy sea of documents? Can't remember which 
 
 Be patient, it's just the start. More info will follow.
 
+[Installation](https://github.com/RococoN8R/oBro-productivity/wiki/Installation#installation-lets-get-started)
+
+
