@@ -12,6 +12,7 @@
 
 ## Recommended, but optional
 ***Tasks***, by Clare Macrae, adds due dates, recurring tasks, done dates and sub-set of checklist items.
+
 8. In **Community Plugins**, click on **Browse** and search for ***Tasks***. 
 9. Click **Install**
 10. Click the checkbox to enable the Tasks plugin
