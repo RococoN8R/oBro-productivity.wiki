@@ -16,7 +16,3 @@ Tags aren't just for decoration, my friend. They're your secret weapons in the b
 Feeling like you're drowning in a stormy sea of documents? Can't remember which note you updated yesterday? Relax, oBro's got your back! Easily track down recently modified pages, saving you time and keeping you from going nuts trying to find them.
 
 Be patient, it's just the start. More info will follow.
-
-[Installation](https://github.com/RococoN8R/oBro-productivity/wiki/Installation#installation-lets-get-started)
-
-
